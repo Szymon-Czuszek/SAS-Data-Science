@@ -27,6 +27,9 @@ The trailing @ holds the current input line so that the next INPUT
     /*-----------------------------------------------------------------------*/
     /* STEP 3: Read individual information                                    */
     /*-----------------------------------------------------------------------*/
+    /*
+    FIRST   - First name, character, maximum length 10
+    */
 
 data custom_dataset;
 input region $ @;
