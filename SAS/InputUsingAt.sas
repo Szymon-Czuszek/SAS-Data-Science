@@ -29,6 +29,7 @@ The trailing @ holds the current input line so that the next INPUT
     /*-----------------------------------------------------------------------*/
     /*
     FIRST   - First name, character, maximum length 10
+    LAST    - Last name, character, maximum length 13
     */
 
 data custom_dataset;
