@@ -32,6 +32,7 @@ The trailing @ holds the current input line so that the next INPUT
     LAST    - Last name, character, maximum length 13
     SEX     - Character variable
     YEARS   - Numeric variable representing age in years
+    MASS    - Numeric variable representing body mass
     */
 
 data custom_dataset;
