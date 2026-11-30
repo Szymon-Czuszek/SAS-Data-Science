@@ -33,6 +33,8 @@ The trailing @ holds the current input line so that the next INPUT
     SEX     - Character variable
     YEARS   - Numeric variable representing age in years
     MASS    - Numeric variable representing body mass
+
+    The colon modifier allows modified list input using the specified character informats.
     */
 
 data custom_dataset;
