@@ -47,7 +47,7 @@ data custom_dataset;
         mass;
 
             /*-----------------------------------------------------------------------*/
-   
+   /* STEP 4: Exclude observations belonging to the Midwest region from the dataset */
 if region ='Midwest' then delete;
 cards;
 Midwest
