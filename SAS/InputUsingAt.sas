@@ -45,6 +45,9 @@ data custom_dataset;
         sex $
         years
         mass;
+
+            /*-----------------------------------------------------------------------*/
+   
 if region ='Midwest' then delete;
 cards;
 Midwest
