@@ -53,6 +53,8 @@ data custom_dataset;
 /*
         If REGION equals "Midwest", DELETE removes the current observation
         from the dataset and immediately stops processing that iteration.
+                All individuals belonging to the Midwest region will be excluded.
+    */
         */
 if region ='Midwest' then delete;
 cards;
