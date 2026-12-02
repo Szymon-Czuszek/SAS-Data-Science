@@ -56,6 +56,9 @@ data custom_dataset;
                 All individuals belonging to the Midwest region will be excluded.
         IF region = 'Midwest' THEN DELETE;
         */
+
+/*-----------------------------------------------------------------------*/
+ 
 if region ='Midwest' then delete;
 cards;
 Midwest
