@@ -58,6 +58,7 @@ data custom_dataset;
         */
 
 /*-----------------------------------------------------------------------*/
+ /* STEP 5: Provide the inline data */
  
 if region ='Midwest' then delete;
 cards;
