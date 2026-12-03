@@ -62,7 +62,7 @@ data custom_dataset;
  /*-----------------------------------------------------------------------*/
 
 if region ='Midwest' then delete;
-cards;
+    CARDS;
 Midwest
 John        Doe          M 35 150.2
 East
