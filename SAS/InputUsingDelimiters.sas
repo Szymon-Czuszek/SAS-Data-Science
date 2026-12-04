@@ -2,6 +2,9 @@
 /* STEP 1: Create the EMPLOYEES dataset */
 /*============================================================================*/
 
+/*
+    Create a dataset named EMPLOYEES containing employee information.
+*/
 data employees;
 infile cards delimiter =',';
 input name $ gender $ age weight;
