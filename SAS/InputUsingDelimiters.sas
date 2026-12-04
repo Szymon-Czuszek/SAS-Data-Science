@@ -1,3 +1,5 @@
+/*============================================================================*/
+
 data employees;
 infile cards delimiter =',';
 input name $ gender $ age weight;
