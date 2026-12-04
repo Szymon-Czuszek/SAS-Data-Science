@@ -1,4 +1,5 @@
 /*============================================================================*/
+/* STEP 1: Create the EMPLOYEES dataset */
 
 data employees;
 infile cards delimiter =',';
