@@ -6,6 +6,7 @@
     Create a dataset named EMPLOYEES containing employee information.
     Variables:
         NAME   - Employee's name (character)
+        GENDER - Employee's gender (character)
 */
 data employees;
 infile cards delimiter =',';
