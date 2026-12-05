@@ -7,6 +7,7 @@
     Variables:
         NAME   - Employee's name (character)
         GENDER - Employee's gender (character)
+        AGE    - Employee's age (numeric)
 */
 data employees;
 infile cards delimiter =',';
