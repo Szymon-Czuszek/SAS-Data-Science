@@ -4,6 +4,8 @@
 
 /*
     Create a dataset named EMPLOYEES containing employee information.
+    Variables:
+        NAME   - Employee's name (character)
 */
 data employees;
 infile cards delimiter =',';
