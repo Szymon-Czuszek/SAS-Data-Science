@@ -12,7 +12,8 @@
         AGE    - Employee's age (numeric)
         WEIGHT - Employee's weight (numeric)
 */
-data employees;
+
+DATA employees;
 infile cards delimiter =',';
 input name $ gender $ age weight;
 cards;
