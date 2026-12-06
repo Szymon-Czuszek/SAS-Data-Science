@@ -10,6 +10,7 @@
         AGE    - Employee's age (numeric)
         WEIGHT - Employee's weight (numeric)
         AGE    - Employee's age (numeric)
+        WEIGHT - Employee's weight (numeric)
 */
 data employees;
 infile cards delimiter =',';
