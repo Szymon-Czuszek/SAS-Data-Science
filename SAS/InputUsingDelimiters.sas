@@ -9,6 +9,7 @@
         GENDER - Employee's gender (character)
         AGE    - Employee's age (numeric)
         WEIGHT - Employee's weight (numeric)
+        AGE    - Employee's age (numeric)
 */
 data employees;
 infile cards delimiter =',';
