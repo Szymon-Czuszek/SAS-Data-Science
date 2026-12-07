@@ -16,7 +16,7 @@
 DATA employees;
 
 /*-----------------------------------------------------------------------*/
-
+/* STEP 2: Specify the input file and delimiter */
 infile cards delimiter =',';
 input name $ gender $ age weight;
 cards;
