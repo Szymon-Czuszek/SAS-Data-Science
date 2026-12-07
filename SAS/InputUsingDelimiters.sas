@@ -9,8 +9,6 @@
         GENDER - Employee's gender (character)
         AGE    - Employee's age (numeric)
         WEIGHT - Employee's weight (numeric)
-        AGE    - Employee's age (numeric)
-        WEIGHT - Employee's weight (numeric)
 */
 
 DATA employees;
