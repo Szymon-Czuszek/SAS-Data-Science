@@ -16,7 +16,9 @@ DATA employees;
 /*-----------------------------------------------------------------------*/
 /* STEP 2: Specify the input file and delimiter */
 /*-----------------------------------------------------------------------*/
-
+/*
+        CARDS provides the inline data below.
+*/
 infile cards delimiter =',';
 input name $ gender $ age weight;
 cards;
