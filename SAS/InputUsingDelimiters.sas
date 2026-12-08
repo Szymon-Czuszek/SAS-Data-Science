@@ -21,6 +21,9 @@ DATA employees;
         DELIMITER=',' tells SAS that commas separate individual values instead of the default whitespace separators.
 */
     INFILE CARDS DELIMITER=',';
+
+/*-----------------------------------------------------------------------*/
+  
 input name $ gender $ age weight;
 cards;
 Alice,F,35,110.2
