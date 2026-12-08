@@ -18,7 +18,7 @@ DATA employees;
 /*-----------------------------------------------------------------------*/
 /*
         CARDS provides the inline data below.
-        DELIMITER=',' tells SAS that commas separate individual values
+        DELIMITER=',' tells SAS that commas separate individual values instead of the default whitespace separators.
 */
 infile cards delimiter =',';
 input name $ gender $ age weight;
