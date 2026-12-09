@@ -26,6 +26,10 @@ DATA employees;
 /* STEP 3: Define the variables to be read */
 /*-----------------------------------------------------------------------*/
 
+    /*
+        NAME   $ - Character variable
+    */
+
 input name $ gender $ age weight;
 cards;
 Alice,F,35,110.2
