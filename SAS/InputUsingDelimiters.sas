@@ -23,7 +23,8 @@ DATA employees;
     INFILE CARDS DELIMITER=',';
 
 /*-----------------------------------------------------------------------*/
-  
+/* STEP 3: Define the variables to be read */
+
 input name $ gender $ age weight;
 cards;
 Alice,F,35,110.2
