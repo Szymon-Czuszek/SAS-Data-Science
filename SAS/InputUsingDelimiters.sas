@@ -33,7 +33,11 @@ DATA employees;
         WEIGHT   - Numeric variable
     */
 
-input name $ gender $ age weight;
+    INPUT
+        name $
+        gender $
+        age
+        weight;
 cards;
 Alice,F,35,110.2
 Michael,M,42,155.8
