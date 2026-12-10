@@ -38,6 +38,7 @@ DATA employees;
         gender $
         age
         weight;
+
 cards;
 Alice,F,35,110.2
 Michael,M,42,155.8
