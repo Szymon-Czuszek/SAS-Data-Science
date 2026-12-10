@@ -29,6 +29,7 @@ DATA employees;
     /*
         NAME   $ - Character variable
         GENDER $ - Character variable
+        AGE      - Numeric variable
     */
 
 input name $ gender $ age weight;
