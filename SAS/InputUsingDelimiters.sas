@@ -40,6 +40,7 @@ DATA employees;
         weight;
 
 /*-----------------------------------------------------------------------*/
+/* STEP 4: Provide the inline comma-separated data */
 cards;
 Alice,F,35,110.2
 Michael,M,42,155.8
