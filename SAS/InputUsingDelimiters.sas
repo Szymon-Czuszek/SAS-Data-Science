@@ -43,7 +43,7 @@ DATA employees;
 /* STEP 4: Provide the inline comma-separated data */
 /*-----------------------------------------------------------------------*/
 
-cards;
+    CARDS;
 Alice,F,35,110.2
 Michael,M,42,155.8
 Emily,F,27,125.4
