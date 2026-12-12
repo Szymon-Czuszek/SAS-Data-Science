@@ -1,5 +1,5 @@
 /*============================================================================*/
-
+/* STEP 1: Create the PERSONNEL dataset                                      */
 data personnel;
 input identifier $1-5 years 6-7 sex $8 mass 9-15;
 cards;
