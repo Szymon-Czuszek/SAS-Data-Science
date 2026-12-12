@@ -49,4 +49,5 @@ Michael,M,42,155.8
 Emily,F,27,125.4
 David,M,51,180.6
 ;
-run;
+
+RUN;
