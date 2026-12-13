@@ -4,6 +4,8 @@
 
 /*
     Create a dataset named PERSONNEL containing employee information.
+    Variables:
+    IDENTIFIER - Employee's name (character)
 */
 data personnel;
 input identifier $1-5 years 6-7 sex $8 mass 9-15;
