@@ -6,6 +6,7 @@
     Create a dataset named PERSONNEL containing employee information.
     Variables:
     IDENTIFIER - Employee's name (character)
+    YEARS      - Employee's years of experience (numeric)
 */
 data personnel;
 input identifier $1-5 years 6-7 sex $8 mass 9-15;
