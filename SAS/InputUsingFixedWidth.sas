@@ -11,6 +11,9 @@
     MASS       - Employee's weight (numeric)
 */
 DATA personnel;
+
+/*-----------------------------------------------------------------------*/
+    
 input identifier $1-5 years 6-7 sex $8 mass 9-15;
 cards;
 Jack 48M128.6
