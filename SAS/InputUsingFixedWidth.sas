@@ -19,6 +19,7 @@ DATA personnel;
 /*
         IDENTIFIER $1-5 - Read a character value from columns 1–5.
         YEARS 6-7      - Read a numeric value from columns 6–7.
+        SEX $8         - Read a character value from column 8.
 */
 input identifier $1-5 years 6-7 sex $8 mass 9-15;
 cards;
