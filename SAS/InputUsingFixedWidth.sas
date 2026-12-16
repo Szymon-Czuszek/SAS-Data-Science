@@ -29,6 +29,7 @@ DATA personnel;
         mass 9-15;
 
 /*-----------------------------------------------------------------------*/
+/* STEP 3: Provide the inline fixed-width data */
 
 cards;
 Jack 48M128.6
