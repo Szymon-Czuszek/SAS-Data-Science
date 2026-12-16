@@ -22,7 +22,11 @@ DATA personnel;
         SEX $8         - Read a character value from column 8.
         MASS 9-15      - Read a numeric value from columns 9–15.
 */
-input identifier $1-5 years 6-7 sex $8 mass 9-15;
+    INPUT
+        identifier $1-5
+        years 6-7
+        sex $8
+        mass 9-15;
 cards;
 Jack 48M128.6
 Ethan58.158.3
