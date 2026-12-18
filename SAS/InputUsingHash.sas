@@ -2,6 +2,9 @@
 /* STEP 1: Create the INDIVIDUAL_INFO dataset*/
 /*============================================================================*/
 
+/*
+    Create a dataset named INDIVIDUAL_INFO containing personal information.
+*/
 data individual_info;
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
