@@ -7,6 +7,7 @@
       Variables:
             FORNAME: First name of the individual (character, length 10)
             SURNAME  - Last name (character)
+            GENDER   - Gender (character)
 */
 data individual_info;
 input forename :$10. surname $13. 
