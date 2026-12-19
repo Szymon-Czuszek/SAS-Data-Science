@@ -4,6 +4,7 @@
 
 /*
     Create a dataset named INDIVIDUAL_INFO containing personal information.
+      Variables:
 */
 data individual_info;
 input forename :$10. surname $13. 
