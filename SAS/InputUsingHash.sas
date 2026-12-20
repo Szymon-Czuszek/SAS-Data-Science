@@ -9,6 +9,7 @@
             SURNAME  - Last name (character)
             GENDER   - Gender (character)
             YEARS    - Age in years (numeric)
+            MASS     - Body mass (numeric)
 
 */
 data individual_info;
