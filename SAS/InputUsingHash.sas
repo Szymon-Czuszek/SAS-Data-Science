@@ -12,7 +12,7 @@
             MASS     - Body mass (numeric)
 
 */
-data individual_info;
+DATA individual_info;
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
 cards;
