@@ -8,6 +8,8 @@
             FORNAME: First name of the individual (character, length 10)
             SURNAME  - Last name (character)
             GENDER   - Gender (character)
+            YEARS    - Age in years (numeric)
+
 */
 data individual_info;
 input forename :$10. surname $13. 
