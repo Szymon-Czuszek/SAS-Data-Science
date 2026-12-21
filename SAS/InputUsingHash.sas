@@ -16,6 +16,7 @@ DATA individual_info;
 
 /*-----------------------------------------------------------------------*/
 /* STEP 2: Define the input structure and line pointer controls */
+/*-----------------------------------------------------------------------*/
 
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
