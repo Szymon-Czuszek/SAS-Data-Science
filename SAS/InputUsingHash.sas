@@ -18,6 +18,10 @@ DATA individual_info;
 /* STEP 2: Define the input structure and line pointer controls */
 /*-----------------------------------------------------------------------*/
 
+/*
+        FORENAME :$10. - Read the first name using a character informat
+                         with a width of 10 characters.
+*/
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
 cards;
