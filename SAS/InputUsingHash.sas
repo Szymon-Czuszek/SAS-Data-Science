@@ -21,6 +21,8 @@ DATA individual_info;
 /*
         FORENAME :$10. - Read the first name using a character informat
                          with a width of 10 characters.
+      SURNAME $13.   - Read the surname as a character value with
+                         a width of 13 characters.
 */
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
