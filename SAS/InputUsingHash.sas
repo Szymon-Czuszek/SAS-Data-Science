@@ -26,6 +26,8 @@ DATA individual_info;
               #2             - Move to the second physical input line of the
                          current observation.
       GENDER $       - Read gender as a character variable.
+                  #3             - Move to the third physical input line of the
+                               current observation.
 */
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
