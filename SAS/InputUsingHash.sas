@@ -25,6 +25,7 @@ DATA individual_info;
                          a width of 13 characters.
               #2             - Move to the second physical input line of the
                          current observation.
+      GENDER $       - Read gender as a character variable.
 */
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
