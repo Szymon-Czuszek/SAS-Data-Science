@@ -23,6 +23,8 @@ DATA individual_info;
                          with a width of 10 characters.
       SURNAME $13.   - Read the surname as a character value with
                          a width of 13 characters.
+              #2             - Move to the second physical input line of the
+                         current observation.
 */
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
