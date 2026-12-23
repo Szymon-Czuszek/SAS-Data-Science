@@ -29,6 +29,7 @@ DATA individual_info;
                   #3             - Move to the third physical input line of the
                                current observation.
       YEARS          - Read age as a numeric variable.
+      MASS           - Read body mass as a numeric variable.
 */
 input forename :$10. surname $13. 
       #2 gender $ #3 years mass;
