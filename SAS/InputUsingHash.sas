@@ -36,6 +36,9 @@ DATA individual_info;
         surname $13.
         #2 gender $
         #3 years mass;
+
+/*-----------------------------------------------------------------------*/
+   
 cards;
 Alice       White		 
 F
