@@ -38,7 +38,7 @@ DATA individual_info;
         #3 years mass;
 
 /*-----------------------------------------------------------------------*/
-   
+/* STEP 3: Provide the inline data*/
 cards;
 Alice       White		 
 F
