@@ -31,8 +31,11 @@ DATA individual_info;
       YEARS          - Read age as a numeric variable.
       MASS           - Read body mass as a numeric variable.
 */
-input forename :$10. surname $13. 
-      #2 gender $ #3 years mass;
+    INPUT
+        forename :$10.
+        surname $13.
+        #2 gender $
+        #3 years mass;
 cards;
 Alice       White		 
 F
