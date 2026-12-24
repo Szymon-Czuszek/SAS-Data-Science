@@ -46,13 +46,13 @@ Alice       White
 F
 35 110.2
 Michael     Brown
-M 
+M
 42 155.8
 Emily       Green
-F 
+F
 27 125.4
-David       Jones 
-M 
+David       Jones
+M
 51 180.6
 ;
 run;
