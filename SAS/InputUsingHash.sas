@@ -41,8 +41,8 @@ DATA individual_info;
 /* STEP 3: Provide the inline data*/
 /*-----------------------------------------------------------------------*/
 
-cards;
-Alice       White		 
+    CARDS;
+Alice       White
 F
 35 110.2
 Michael     Brown
