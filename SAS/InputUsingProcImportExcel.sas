@@ -6,7 +6,8 @@
     Assign the location of the Excel workbook to the fileref INPUTFILE.
 	This allows us to reference the file using INPUTFILE instead of repeatedly specifying the full file path.
 */
-FILENAME inputfile '/home/u62422869/The Simplest Guide to SAS/employee_data.xlsx';
+FILENAME inputfile
+    '/home/u62422869/The Simplest Guide to SAS/employee_data.xlsx';
 
 PROC IMPORT DATAFILE = inputfile
 		DBMS = xlsx
