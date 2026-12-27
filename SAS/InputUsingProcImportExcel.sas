@@ -23,5 +23,10 @@ PROC IMPORT
     DBMS=XLSX
     OUT=employee_data
     REPLACE;
-		GETNAMES = yes;
+
+    /*
+        GETNAMES=YES tells SAS to use the first row of the Excel worksheet
+        as variable names instead of treating it as data.
+    */
+    GETNAMES=YES;
 RUN;
