@@ -13,6 +13,11 @@ FILENAME inputfile
 /* STEP 2: Import the Excel workbook into SAS */
 /*============================================================================*/
 
+/*
+    PROC IMPORT automatically reads an external file and creates
+    a SAS dataset based on its contents.
+*/
+
 PROC IMPORT DATAFILE = inputfile
 		DBMS = xlsx
 		OUT = employee_data;
