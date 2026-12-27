@@ -10,7 +10,7 @@ FILENAME inputfile
     '/home/u62422869/The Simplest Guide to SAS/employee_data.xlsx';
 
 /*============================================================================*/
-
+/* STEP 2: Import the Excel workbook into SAS */
 PROC IMPORT DATAFILE = inputfile
 		DBMS = xlsx
 		OUT = employee_data;
