@@ -18,8 +18,10 @@ FILENAME inputfile
     a SAS dataset based on its contents.
 */
 
-PROC IMPORT DATAFILE = inputfile
-		DBMS = xlsx
-		OUT = employee_data;
+PROC IMPORT
+    DATAFILE=inputfile
+    DBMS=XLSX
+    OUT=employee_data
+    REPLACE;
 		GETNAMES = yes;
 RUN;
