@@ -5,7 +5,8 @@
 /*
     Create a dataset named PERSONAL_DATA containing personal information.
 
-        Variables
+        Variables:
+            first_name: First name of the individual (character, length 10)
 */
 
 DATA personal_data;
