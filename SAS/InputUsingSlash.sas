@@ -2,6 +2,10 @@
 /* STEP 1: Create the PERSONAL_DATA dataset */
 /*============================================================================*/
 
+/*
+    Create a dataset named PERSONAL_DATA containing personal information.
+*/
+
 DATA personal_data;
 INPUT first_name :$10. last_name $13. 
       / sex $ years mass;
