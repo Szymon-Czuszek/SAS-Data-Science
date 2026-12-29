@@ -4,6 +4,8 @@
 
 /*
     Create a dataset named PERSONAL_DATA containing personal information.
+
+        Variables
 */
 
 DATA personal_data;
