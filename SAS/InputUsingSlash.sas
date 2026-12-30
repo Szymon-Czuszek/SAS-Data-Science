@@ -8,6 +8,7 @@
         Variables:
             first_name: First name of the individual (character, length 10)
                 LAST_NAME  - Last name (character)
+                    SEX        - Gender (character)
 */
 
 DATA personal_data;
