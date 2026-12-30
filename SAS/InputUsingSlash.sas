@@ -9,6 +9,7 @@
             first_name: First name of the individual (character, length 10)
                 LAST_NAME  - Last name (character)
                     SEX        - Gender (character)
+                        YEARS      - Age in years (numeric)
 */
 
 DATA personal_data;
