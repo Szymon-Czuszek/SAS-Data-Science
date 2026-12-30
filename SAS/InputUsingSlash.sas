@@ -10,6 +10,7 @@
                 LAST_NAME  - Last name (character)
                     SEX        - Gender (character)
                         YEARS      - Age in years (numeric)
+                            MASS       - Body mass (numeric)
 */
 
 DATA personal_data;
