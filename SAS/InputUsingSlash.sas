@@ -14,7 +14,9 @@
 */
 
 DATA personal_data;
-      
+
+/*-----------------------------------------------------------------------*/
+    
 INPUT first_name :$10. last_name $13. 
       / sex $ years mass;
 CARDS;
