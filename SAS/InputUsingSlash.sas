@@ -16,7 +16,7 @@
 DATA personal_data;
 
 /*-----------------------------------------------------------------------*/
-    
+/* STEP 2: Define the input structure */
 INPUT first_name :$10. last_name $13. 
       / sex $ years mass;
 CARDS;
