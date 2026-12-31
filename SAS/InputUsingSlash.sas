@@ -19,6 +19,10 @@ DATA personal_data;
 /* STEP 2: Define the input structure */
 /*-----------------------------------------------------------------------*/
 
+/*
+        FIRST_NAME :$10. - Read the first name using a character informat with a width of 10 characters.
+*/
+
 INPUT first_name :$10. last_name $13. 
       / sex $ years mass;
 CARDS;
