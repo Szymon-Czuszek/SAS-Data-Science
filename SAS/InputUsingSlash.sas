@@ -24,6 +24,7 @@ DATA personal_data;
         LAST_NAME  - Last name (character)
         SEX        - Gender (character)
         YEARS      - Age in years (numeric)
+        MASS       - Body mass (numeric)
 */
 
 INPUT first_name :$10. last_name $13. 
