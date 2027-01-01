@@ -21,6 +21,7 @@ DATA personal_data;
 
 /*
         FIRST_NAME :$10. - Read the first name using a character informat with a width of 10 characters.
+        LAST_NAME  - Last name (character)
 */
 
 INPUT first_name :$10. last_name $13. 
