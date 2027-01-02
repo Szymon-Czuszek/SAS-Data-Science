@@ -36,7 +36,7 @@ DATA personal_data;
         mass;
 
 /*-----------------------------------------------------------------------*/
-
+/* STEP 3: Provide the inline data */
 CARDS;
 Alice       White		 
 F 35 110.2
