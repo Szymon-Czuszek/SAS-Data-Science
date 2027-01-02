@@ -27,8 +27,8 @@ DATA personal_data;
         MASS       - Body mass (numeric)
 */
 
-INPUT first_name :$10. last_name $13. 
-      / sex $ years mass;
+    INPUT
+        first_name :$10.
 CARDS;
 Alice       White		 
 F 35 110.2
